@@ -1,0 +1,12 @@
+/* Fondos y animaciones */
+.art{position:absolute;right:-30px;top:30px;width:min(520px,75%);opacity:.22;pointer-events:none;color:var(--link);animation:float 9s ease-in-out infinite alternate}
+.dark .art{color:#38BDF8;opacity:.2}
+#home .art{left:-60px;right:auto;top:auto;bottom:-20px}
+.soft .art,#contact .art{right:auto;left:-40px;top:auto;bottom:0}
+@keyframes float{to{transform:translateY(-24px) rotate(2deg)}}
+.hero svg[role] path{stroke-dasharray:8 6;animation:flow 2s linear infinite}@keyframes flow{to{stroke-dashoffset:-28}}
+.hero h1,.hero p,.hero .row{animation:up .8s both}.hero p{animation-delay:.15s}.hero .row{animation-delay:.3s}@keyframes up{from{opacity:0;translate:0 28px}}
+.js .rv{translate:0 36px;transition:opacity .7s,translate .7s}.js .rv.in{translate:0}
+.js .rv.in .card,.js .rv.in ol li,.js .rv.in .why>div,.js .rv.in .list>div{animation:up .6s backwards}
+.rv :nth-child(2){animation-delay:.1s!important}.rv :nth-child(3){animation-delay:.2s!important}.rv :nth-child(4){animation-delay:.3s!important}.rv :nth-child(5){animation-delay:.4s!important}.rv :nth-child(6){animation-delay:.5s!important}
+@media(prefers-reduced-motion:reduce){*,*::before{animation:none!important}.js .rv{translate:0}}

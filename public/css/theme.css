@@ -1,0 +1,12 @@
+/* Acento naranja, software, idiomas y responsive */
+.btn{background:#F97316;border-color:#F97316;color:#0B1220}.btn:hover{background:#FB923C;transform:translateY(-3px);box-shadow:0 8px 20px #f9731655}
+.ghost{background:none;color:#fff;border-color:#F97316}
+.logo b,#menu a:not(.btn):hover{color:#F97316}
+h2::after{content:"";display:block;width:56px;height:4px;background:#F97316;margin-top:12px}.center h2::after{margin-inline:auto}
+.card:hover{border-color:#F97316;transform:translateY(-8px);box-shadow:0 14px 30px #0b122022}.card:hover svg.lucide{color:#F97316;transform:scale(1.2) rotate(-6deg)}svg.lucide{transition:.3s}
+ol li{border-color:#F97316}ol li::before{background:#F97316;color:#0B1220}
+section{position:relative;overflow:hidden}section>.w{position:relative}
+.four{grid-template-columns:repeat(4,1fr)}.card ul{padding-left:18px;margin-top:10px;color:var(--muted)}
+#lang{display:flex;gap:4px}#lang button{background:none;border:1px solid #33415c;border-radius:6px;color:#fff;font:700 .8rem Manrope,sans-serif;padding:6px 9px;cursor:pointer}#lang [aria-pressed=true]{background:#F97316;color:#0B1220;border-color:#F97316}
+@media(max-width:1100px){nav{gap:12px}#burger{display:block}#menu{display:none;position:absolute;top:72px;left:0;right:0;background:var(--navy);flex-direction:column;padding:20px}#menu.open{display:flex}}
+@media(max-width:860px){.four{grid-template-columns:1fr}.art{opacity:.08}}
